@@ -1,0 +1,1 @@
+Assignment Evaluation. Write down your thoughts on the prework. Were the expectations clear? What parts really connected with you? Could any topics have been presented better? Was any of the assignment a review for you?
