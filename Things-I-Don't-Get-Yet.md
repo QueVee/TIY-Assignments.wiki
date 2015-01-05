@@ -1,0 +1,1 @@
+Things I Don't Get Yet. Write down current struggles.
