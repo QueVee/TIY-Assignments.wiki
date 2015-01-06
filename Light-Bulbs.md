@@ -1,9 +1,15 @@
-Light Bulbs. Write down things about Ruby and git that you understand already.
+**Light Bulbs. Write down things about Ruby and git that you understand already.**
 
-Ruby:
+**Ruby:**
 
 I have to say that so far I understand what we have covered, however, looking at a blank command line and putting it down, I am at a loss.  I have to go back to all my resources to refresh.  Hopefully my memory will improve quickly!  
 
-Git:
+**Git:**
 
 Git just confuses me and I seem to be spending more time poking around for the correct avenue.  This may just be a signal for me to study it more.
+
+**Followup after lecture:**
+
+**Ruby** - I understand why most of the code I've seen runs and/or what it will do.  I still struggle with how to write it from a blank screen!  Not sure if continuous practice will make that better.
+
+**Git** - Still not sure about the more in-depth parts of cloning to desktop, git push or pull requests.
