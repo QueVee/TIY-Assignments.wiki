@@ -7,3 +7,7 @@ I also just don't get this MAC!  Maybe as time goes on MAC and I will have a bet
 Followup after lecture:
 
 GitHub is still an issue.  I also could not get the code day_1.rb to run in the command line.
+
+**1/6/2015 DAY TWO!!!**
+
+Struggles?  What struggles?  It is all cake sitting here in a room full of 'experts'!  When I am on my own, then we see the real struggle.  I believe my issue will be the usual; blank screen/blank head!  
