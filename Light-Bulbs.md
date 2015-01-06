@@ -13,3 +13,7 @@ Git just confuses me and I seem to be spending more time poking around for the c
 **Ruby** - I understand why most of the code I've seen runs and/or what it will do.  I still struggle with how to write it from a blank screen!  Not sure if continuous practice will make that better.
 
 **Git** - Still not sure about the more in-depth parts of cloning to desktop, git push or pull requests.
+
+**1/6/2015 DAY TWO!!!**
+
+Hmm.  My mind is racing with sooo much information I can't think of one thing.  When I did the pre-work and studied on my own, I found a lot of good information. Yet, sitting through the functions part of lecture made me realize how many ways there are to do one thing.  I think many of my classmates are more advanced in this part than I.  I think the GitHub lecture today was probably the aha moment. Hopefully I understand as much as I think I do now :).
