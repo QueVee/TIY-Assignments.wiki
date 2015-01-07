@@ -15,3 +15,5 @@ I also worked on only one file and I think I chose poorly.  I should have starte
 **1/6/2015 DAY TWO!!!**
 
 I am feeling much more confident about GitHub.  Thank you Brian!  I think this would be beneficial first day material for future classes.  As I mentioned earlier to several others, I think I got it today; famous last words!  However, like my french, I can read but I cannot speak it; so we will see what happens.
+
+It is 12:31 am and I have no clue how to work the assignment.  I worked on my data files and the code file from yesterday's work.  Can't find the code files I pushed up for yesterday and today.  Maybe I still don't know what I am doing in Git.  Could be the push command is confusing me still.  
