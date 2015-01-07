@@ -10,4 +10,6 @@ GitHub is still an issue.  I also could not get the code day_1.rb to run in the 
 
 **1/6/2015 DAY TWO!!!**
 
-Struggles?  What struggles?  It is all cake sitting here in a room full of 'experts'!  When I am on my own, then we see the real struggle.  I believe my issue will be the usual; blank screen/blank head!  
+Struggles?  What struggles?  It is all cake sitting here in a room full of 'experts'!  When I am on my own, then we see the real struggle.  I believe my issue will be the usual; blank screen/blank head! 
+
+I am struggling with today's code assignment.  Problems with Git Push as well.  Can't find two of my files. 
