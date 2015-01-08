@@ -17,3 +17,9 @@ I also worked on only one file and I think I chose poorly.  I should have starte
 I am feeling much more confident about GitHub.  Thank you Brian!  I think this would be beneficial first day material for future classes.  As I mentioned earlier to several others, I think I got it today; famous last words!  However, like my french, I can read but I cannot speak it; so we will see what happens.
 
 It is 12:31 am and I have no clue how to work the assignment.  I worked on my data files and the code file from yesterday's work.  Can't find the code files I pushed up for yesterday and today.  Maybe I still don't know what I am doing in Git.  Could be the push command is confusing me still.  
+
+**1/7/2015 DAY THREE!!!**
+
+Was feeling confused and tired at the start this morning.  Brian did a tremendous job walking us through the assignment.  Had some Git issues again.  Hopefully soon, I will have it down.
+
+I worked a lot with Andell today.  So far I am through two of the assignments, but I had to google so much I don't feel like I really understand all that I did.  I am stuck on the numbers to words.  At least I am started. Planning on getting a bit more rest tonight, however, it is already pushing 11:00 pm!
