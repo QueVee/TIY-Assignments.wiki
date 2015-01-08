@@ -19,3 +19,9 @@ Git just confuses me and I seem to be spending more time poking around for the c
 Hmm.  My mind is racing with sooo much information I can't think of one thing.  When I did the pre-work and studied on my own, I found a lot of good information. Yet, sitting through the functions part of lecture made me realize how many ways there are to do one thing.  I think many of my classmates are more advanced in this part than I.  I think the GitHub lecture today was probably the aha moment. Hopefully I understand as much as I think I do now :).
 
 No lightbulb moments at this time.
+
+**1/7/2015 DAY THREE!!**
+
+Feel good about yesterday's assignment now.  Makes sense when I am walked through the steps.  I did have one or two lightbulb moments during lecture!  I will take what I can.
+
+This evening the bulb is dim.
