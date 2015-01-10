@@ -19,3 +19,7 @@ I am struggling with today's code assignment.  Problems with Git Push as well.  
 Same issues.  Not sure where to start on my own.  Trying to keep methods, variables, etc. straight in my head.
 
 Still spending too much time getting the assignments set up.  
+
+**1/8/2015 DAY FOUR!!**
+
+Still struggling with concepts.  I am realizing there is a pattern or structure to this but I am not there yet. 
