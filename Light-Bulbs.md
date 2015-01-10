@@ -29,3 +29,7 @@ This evening the bulb is dim.
 **1/8/2015 DAY FOUR!!**
 
 Not a good day for me.  
+
+**1/9/2015 DAY FIVE!!**
+
+One week in and I started to put small things together today.  Thank God for a good nights sleep!  I see some structure now.
