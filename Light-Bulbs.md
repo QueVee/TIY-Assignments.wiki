@@ -25,3 +25,7 @@ No lightbulb moments at this time.
 Feel good about yesterday's assignment now.  Makes sense when I am walked through the steps.  I did have one or two lightbulb moments during lecture!  I will take what I can.
 
 This evening the bulb is dim.
+
+**1/8/2015 DAY FOUR!!**
+
+Not a good day for me.  
