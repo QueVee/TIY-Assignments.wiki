@@ -23,3 +23,7 @@ Still spending too much time getting the assignments set up.
 **1/8/2015 DAY FOUR!!**
 
 Still struggling with concepts.  I am realizing there is a pattern or structure to this but I am not there yet. 
+
+**1/9/2015 DAY FIVE!!**
+
+While I am starting to understand structure, I still struggle with what goes where and sometimes why.  Especially now with this game. I don't understand the what symbols to use or why, what to put in the test page to make it all work and why. 
