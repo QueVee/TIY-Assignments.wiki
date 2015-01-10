@@ -23,3 +23,9 @@ It is 12:31 am and I have no clue how to work the assignment.  I worked on my da
 Was feeling confused and tired at the start this morning.  Brian did a tremendous job walking us through the assignment.  Had some Git issues again.  Hopefully soon, I will have it down.
 
 I worked a lot with Andell today.  So far I am through two of the assignments, but I had to google so much I don't feel like I really understand all that I did.  I am stuck on the numbers to words.  At least I am started. Planning on getting a bit more rest tonight, however, it is already pushing 11:00 pm!
+
+**1/8/2015 DAY FOUR!!!**
+
+This morning was tough with the numbers again.  I can't seem to wrap my head around the concepts enough to get started. 
+
+After lecture, everything is in perspective until I get on my own!  The game sent us into another direction with new things. I guess I don't know enough to ask the right questions.  
