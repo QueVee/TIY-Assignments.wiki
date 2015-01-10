@@ -29,3 +29,8 @@ I worked a lot with Andell today.  So far I am through two of the assignments, b
 This morning was tough with the numbers again.  I can't seem to wrap my head around the concepts enough to get started. 
 
 After lecture, everything is in perspective until I get on my own!  The game sent us into another direction with new things. I guess I don't know enough to ask the right questions.  
+
+**1/9/2015 DAY FIVE!!**
+
+The assignment for last night was easier than the rest, however, I had to really study up on the game since I didn't know how it was played.  I asked several people how to play to get a good cross reference.
+
