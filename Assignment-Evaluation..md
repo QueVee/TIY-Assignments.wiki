@@ -34,3 +34,6 @@ After lecture, everything is in perspective until I get on my own!  The game sen
 
 The assignment for last night was easier than the rest, however, I had to really study up on the game since I didn't know how it was played.  I asked several people how to play to get a good cross reference.
 
+1/12/2015 DAY 8!!!
+
+I am hoping the Ruby Koans will help.  I am so confused about all of this.  I start each morning understanding what I see during lecture but get lost when it comes to application.  Obviously, I am not getting this stuff.
