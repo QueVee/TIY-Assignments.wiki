@@ -34,6 +34,8 @@ After lecture, everything is in perspective until I get on my own!  The game sen
 
 The assignment for last night was easier than the rest, however, I had to really study up on the game since I didn't know how it was played.  I asked several people how to play to get a good cross reference.
 
-1/12/2015 DAY 8!!!
+**1/12/2015 DAY EIGHT!!!**
 
 I am hoping the Ruby Koans will help.  I am so confused about all of this.  I start each morning understanding what I see during lecture but get lost when it comes to application.  Obviously, I am not getting this stuff.
+
+After lab I feel better. Having Andell walk me through each step has been a tremendous help.  It's one thing though to have two pages to work on, but wolf, wolfpack and two test pages???  Yikes.
