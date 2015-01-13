@@ -33,3 +33,6 @@ Not a good day for me.
 **1/9/2015 DAY FIVE!!**
 
 One week in and I started to put small things together today.  Thank God for a good nights sleep!  I see some structure now.
+
+**1/12/2015 DAY EIGHT!!**
+Walking through it over and over, gave me some insight into how to actually do something!  Test page was a wash for me until I realized it was the starting point.
