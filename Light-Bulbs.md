@@ -36,3 +36,6 @@ One week in and I started to put small things together today.  Thank God for a g
 
 **1/12/2015 DAY EIGHT!!**
 Walking through it over and over, gave me some insight into how to actually do something!  Test page was a wash for me until I realized it was the starting point.
+
+**1/14/2015 DAY TEN!!**
+No new light bulbs but a glimmer of 'oh yeah, I've seen that.  It is coming ever so slowly.
