@@ -39,3 +39,7 @@ The assignment for last night was easier than the rest, however, I had to really
 I am hoping the Ruby Koans will help.  I am so confused about all of this.  I start each morning understanding what I see during lecture but get lost when it comes to application.  Obviously, I am not getting this stuff.
 
 After lab I feel better. Having Andell walk me through each step has been a tremendous help.  It's one thing though to have two pages to work on, but wolf, wolfpack and two test pages???  Yikes.
+
+**1/14/2015 DAY TEN!!**
+
+The Koans was my biggest event last evening.  Even though I used irb to find answers, I had difficulty finding simple answers to the questions of 'why' on some of them.  With what I learned yesterday, I was able to work on my wolfpack a bit and passed another test.  I am not sure though the tests will be relevant in the end.
