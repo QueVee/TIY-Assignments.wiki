@@ -31,3 +31,7 @@ While I am starting to understand structure, I still struggle with what goes whe
 **1/12/2015 DAY EIGHT!!**
 
 Even though we take each piece in baby steps, I sometimes don't know in which baby shoes.  (It's) there in my head, I can feel it, but I can't always express it.
+
+**1/14/2015 DAY TEN!!**
+
+Things I don't get yet are where to put everything in the structure of a test_page or file.rb.  It takes me a little bit for the concepts we have been practicing yesterday and today to sink it.  I still have issues on when to place them to make them work.  Especially the @!
