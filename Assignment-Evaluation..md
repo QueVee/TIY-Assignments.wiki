@@ -43,3 +43,5 @@ After lab I feel better. Having Andell walk me through each step has been a trem
 **1/14/2015 DAY TEN!!**
 
 The Koans was my biggest event last evening.  Even though I used irb to find answers, I had difficulty finding simple answers to the questions of 'why' on some of them.  With what I learned yesterday, I was able to work on my wolfpack a bit and passed another test.  I am not sure though the tests will be relevant in the end.
+
+This morning was great.  I could really follow along.  THe afternoon cleaning up git was a mess.  I was going to put it aside but cml was giving me fatals and would not change branches.  I finally got to a point where I could make some progress.  Stopped when I had a handful of questions I need answered so I dont end up in the same place.
