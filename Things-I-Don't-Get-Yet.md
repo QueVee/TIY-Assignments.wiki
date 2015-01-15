@@ -12,7 +12,9 @@ GitHub is still an issue.  I also could not get the code day_1.rb to run in the 
 
 Struggles?  What struggles?  It is all cake sitting here in a room full of 'experts'!  When I am on my own, then we see the real struggle.  I believe my issue will be the usual; blank screen/blank head! 
 
-I am struggling with today's code assignment.  Problems with Git Push as well.  Can't find two of my files. 
+I am struggling with today's code assignment.  Problems with Git Push as well.  Can't find two of my 
+
+files. 
 
 **1/7/2015 DAY THREE!!!**
 
@@ -35,3 +37,5 @@ Even though we take each piece in baby steps, I sometimes don't know in which ba
 **1/14/2015 DAY TEN!!**
 
 Things I don't get yet are where to put everything in the structure of a test_page or file.rb.  It takes me a little bit for the concepts we have been practicing yesterday and today to sink it.  I still have issues on when to place them to make them work.  Especially the @!
+
+Koans the methods and Triangle Project.  Even though I used irb and goole, I found that I still had questions.  Have a few questions regarding github.
