@@ -5,11 +5,9 @@ My biggest struggle is remembering specific commands, syntax, how do I start my 
 I also just don't get this MAC!  Maybe as time goes on MAC and I will have a better relationship. :)
 
 Followup after lecture:
-
 GitHub is still an issue.  I also could not get the code day_1.rb to run in the command line.
 
 **1/6/2015 DAY TWO!!!**
-
 Struggles?  What struggles?  It is all cake sitting here in a room full of 'experts'!  When I am on my own, then we see the real struggle.  I believe my issue will be the usual; blank screen/blank head! 
 
 I am struggling with today's code assignment.  Problems with Git Push as well.  Can't find two of my 
@@ -17,25 +15,23 @@ I am struggling with today's code assignment.  Problems with Git Push as well.  
 files. 
 
 **1/7/2015 DAY THREE!!!**
-
 Same issues.  Not sure where to start on my own.  Trying to keep methods, variables, etc. straight in my head.
 
 Still spending too much time getting the assignments set up.  
 
 **1/8/2015 DAY FOUR!!**
-
 Still struggling with concepts.  I am realizing there is a pattern or structure to this but I am not there yet. 
 
 **1/9/2015 DAY FIVE!!**
-
 While I am starting to understand structure, I still struggle with what goes where and sometimes why.  Especially now with this game. I don't understand what symbols to use or why, what to put in the test page to make it all work and why. 
 
 **1/12/2015 DAY EIGHT!!**
-
 Even though we take each piece in baby steps, I sometimes don't know in which baby shoes.  (It's) there in my head, I can feel it, but I can't always express it.
 
 **1/14/2015 DAY TEN!!**
-
 Things I don't get yet are where to put everything in the structure of a test_page or file.rb.  It takes me a little bit for the concepts we have been practicing yesterday and today to sink it.  I still have issues on when to place them to make them work.  Especially the @!
 
 Koans the methods and Triangle Project.  Even though I used irb and goole, I found that I still had questions.  Have a few questions regarding github.
+
+**1/15/2015 DAY ELEVEN!!**
+I still don't know when to call a variable a variable, an instance variable an instance variable, a method a method (you get my drift).  When we are discussing our work or I have questions, I don't know the verbiage yet.  I need to find a way to figure that out.  Oh, and it seems I need more time for things to sink in.
