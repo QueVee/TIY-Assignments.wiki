@@ -44,4 +44,8 @@ After lab I feel better. Having Andell walk me through each step has been a trem
 
 The Koans was my biggest event last evening.  Even though I used irb to find answers, I had difficulty finding simple answers to the questions of 'why' on some of them.  With what I learned yesterday, I was able to work on my wolfpack a bit and passed another test.  I am not sure though the tests will be relevant in the end.
 
-This morning was great.  I could really follow along.  THe afternoon cleaning up git was a mess.  I was going to put it aside but cml was giving me fatals and would not change branches.  I finally got to a point where I could make some progress.  Stopped when I had a handful of questions I need answered so I dont end up in the same place.
+This morning was great.  I could really follow along.  The afternoon cleaning up git was a mess.  I was going to put it aside but cml was giving me fatals and would not change branches.  I finally got to a point where I could make some progress.  Stopped when I had a handful of questions I need answered so I don't end up in the same place.
+
+**1/15/2015 DAY ELEVEN!!**
+
+The morning session was great.  Stopped absorbing somewhere around the compare houses part.  I hope this in some way helps with the assignment.  The assignment looks huge.  I don't know the game of poker at all (like blackjack) so I will have to wrap my head around that first.
