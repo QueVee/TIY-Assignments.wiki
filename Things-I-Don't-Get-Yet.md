@@ -35,3 +35,6 @@ Koans the methods and Triangle Project.  Even though I used irb and goole, I fou
 
 **1/15/2015 DAY ELEVEN!!**
 I still don't know when to call a variable a variable, an instance variable an instance variable, a method a method (you get my drift).  When we are discussing our work or I have questions, I don't know the verbiage yet.  I need to find a way to figure that out.  Oh, and it seems I need more time for things to sink in.
+
+**1/20/2015 I'VE LOST TRACK!!**
+There seems to be something new added to the list everyday.  I am still confusing myself on the variables, arguments, etc and when to put them as arguments or attr reader items.
