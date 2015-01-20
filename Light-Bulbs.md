@@ -38,3 +38,6 @@ No new light bulbs but a glimmer of 'oh yeah, I've seen that.  It is coming ever
 
 **1/15/2015 DAY ELEVEN!!**
 The link between two pages of code and two pages of test really started to sink in today.  I just need to remember to link them!
+
+**1/20/2015 I LOST TRACK!**
+Forget what I wrote on the 15th.  I am confused again but hopefully with today's assignment that will become clearer.  Small things came to light over the weekend, like how important the method names match the test defs.
