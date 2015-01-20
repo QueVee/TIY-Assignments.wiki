@@ -49,3 +49,6 @@ This morning was great.  I could really follow along.  The afternoon cleaning up
 **1/15/2015 DAY ELEVEN!!**
 
 The morning session was great.  Stopped absorbing somewhere around the compare houses part.  I hope this in some way helps with the assignment.  The assignment looks huge.  I don't know the game of poker at all (like blackjack) so I will have to wrap my head around that first.
+
+**1/20/2015 I LOST TRACK!**
+Lecture was good to see the things I didn't get to.  I still have a lot of things to remember.  The basics are starting to sink in(starting I said...)  Everything else for the assignment will be up to me.  
