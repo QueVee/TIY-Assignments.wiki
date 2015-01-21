@@ -56,4 +56,4 @@ Lecture was good to see the things I didn't get to.  I still have a lot of thing
 Frustrating today.  Don't know what happened with Github but my commits and folders are all messed up again.  Fought with that for awhile and they still are messed up.  I had them fixed last assignment.  The pry won't download for some reason.  Took all evening for the xcode to download.  Thankfully I finished the html.  Better luck tomorrow I hope.
 
 **1/21/15 WHATEVER!!**
-I didn't realized how lost I was until today.  I didn't get yesterday's assignment working and this morning's discussion was way too fast for me.  Then the html/css didn't help. I can barely keep up with the rest of everything.  Today's assignment is again, overwhelming.  I will see what I have in three hours!
+I didn't realized how lost I was until today.  I didn't get yesterday's assignment working and this morning's discussion was way too fast for me.  Then trying to take in the html/css didn't help lessen my overload. I can barely keep up with the rest of everything.  Today's assignment is again, overwhelming.  I will see what I have in three hours!
