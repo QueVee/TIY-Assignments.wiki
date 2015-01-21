@@ -41,3 +41,6 @@ The link between two pages of code and two pages of test really started to sink 
 
 **1/20/2015 I LOST TRACK!**
 Forget what I wrote on the 15th.  I am confused again but hopefully with today's assignment that will become clearer.  Small things came to light over the weekend, like how important the method names match the test defs.
+
+**1/21/2015 WHATEVER!!**
+My light bulb of the day... 
