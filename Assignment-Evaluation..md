@@ -52,3 +52,5 @@ The morning session was great.  Stopped absorbing somewhere around the compare h
 
 **1/20/2015 I LOST TRACK!**
 Lecture was good to see the things I didn't get to.  I still have a lot of things to remember.  The basics are starting to sink in(starting I said...)  Everything else for the assignment will be up to me.  
+
+Frustrating today.  Don't know what happened with Github but my commits and folders are all messed up again.  Fought with that for awhile and they still are messed up.  I had them fixed last assignment.  The pry won't download for some reason.  Took all evening for the xcode to download.  Thankfully I finished the html.  Better luck tomorrow I hope.
