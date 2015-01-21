@@ -38,3 +38,7 @@ I still don't know when to call a variable a variable, an instance variable an i
 
 **1/20/2015 I'VE LOST TRACK!!**
 There seems to be something new added to the list everyday.  I am still confusing myself on the variables, arguments, etc and when to put them as arguments or attr reader items.
+
+**1/21/2015 WHATEVER!!**
+Days_of_Confusion = [1..16].count { |x| x > 0 }
+=> 16  
