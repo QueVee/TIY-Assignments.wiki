@@ -57,3 +57,8 @@ Frustrating today.  Don't know what happened with Github but my commits and fold
 
 **1/21/15 WHATEVER!!**
 I didn't realized how lost I was until today.  I didn't get yesterday's assignment working and this morning's discussion was way too fast for me.  Then trying to take in the html/css didn't help lessen my overload. I can barely keep up with the rest of everything.  Today's assignment is again, overwhelming.  I will see what I have in three hours!
+
+**1/22/2015 DAY THREE OF FOUR DAY WEEK**
+I didn't get much of the assignment completed for yesterday.  I was really stuck on how to get everything to html.  It is easier to make a simple webpage and put it out there than taking .rb files and getting them to work there.  So confused.
+
+The assignment for the weekend seemed really daunting.  I read and re-read the Middleman "Getting Started"  page trying to get a grasp on what to do.  Google search wasn't much better.  It seems most others who used Middleman had other features or were using some other 'something' I didn't understand.  I spent hours researching.  I finally went home and decided to start writing out my plans for my site.  Made some progress.  I read the Middleman "Getting Started" one more time and "Template Helpers" page. This time I actually this I understand some of it.
