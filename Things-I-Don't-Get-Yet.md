@@ -40,5 +40,8 @@ I still don't know when to call a variable a variable, an instance variable an i
 There seems to be something new added to the list everyday.  I am still confusing myself on the variables, arguments, etc and when to put them as arguments or attr reader items.
 
 **1/21/2015 WHATEVER!!**
-Days_of_Confusion = [1..16].count { |x| x > 0 }
+Days_of_Confusion = [1..16].count { |x| x > 15 }  HMMMM...
+
+**1/22/2015 DAY THREE OF A FOUR DAY WEEK**
+I have a really hard time putting all the pieces together and getting it down on the screen.  Because I have seen different ways to do one thing, I confuse them and try to put the wrong parts together.  
  
