@@ -45,3 +45,5 @@ Days_of_Confusion = [1..16].count { |x| x > 15 }  HMMMM...
 **1/22/2015 DAY THREE OF A FOUR DAY WEEK**
 I have a really hard time putting all the pieces together and getting it down on the screen.  Because I have seen different ways to do one thing, I confuse them and try to put the wrong parts together.  
  
+**1/26/2015 DAY ONE OF WEEK FOUR**
+I don't understand most of what we went over today.  Or, I should explain that it went so fast I am not sure where to start now.  The tutorials didn't really give the basics of the basics.
