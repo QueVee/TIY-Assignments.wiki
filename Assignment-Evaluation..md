@@ -62,3 +62,6 @@ I didn't realized how lost I was until today.  I didn't get yesterday's assignme
 I didn't get much of the assignment completed for yesterday.  I was really stuck on how to get everything to html.  It is easier to make a simple webpage and put it out there than taking .rb files and getting them to work there.  So confused.
 
 The assignment for the weekend seemed really daunting.  I read and re-read the Middleman "Getting Started"  page trying to get a grasp on what to do.  Google search wasn't much better.  It seems most others who used Middleman had other features or were using some other 'something' I didn't understand.  I spent hours researching.  I finally went home and decided to start writing out my plans for my site.  Made some progress.  I read the Middleman "Getting Started" one more time and "Template Helpers" page. This time I actually this I understand some of it.
+
+**1/26/2015 DAY ONE OF WEEK FOUR**
+I feel pretty good about yesterday's assignment but would have liked more time if you can imagine that!  This assignment has me stumped.  So many files: where to save them or what to open, when and how to start cml...  Confusing.
