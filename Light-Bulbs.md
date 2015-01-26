@@ -47,3 +47,6 @@ My light bulb of the day...
 
 **1/22/2015 DAY THREE OF A FOUR DAY WEEK**
 I realized that I probably do know more than it seems.  I am able to help others find or think about issues they are having.  I think the pace is too fast for me to fully understand the concepts so I struggle to keep up.
+
+**1/26/2015**
+I guess I wrote more ruby in my webpage than I realized.  Feel pretty good about that.
