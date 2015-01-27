@@ -65,3 +65,6 @@ The assignment for the weekend seemed really daunting.  I read and re-read the M
 
 **1/26/2015 DAY ONE OF WEEK FOUR**
 I feel pretty good about yesterday's assignment but would have liked more time if you can imagine that!  This assignment has me stumped.  So many files: where to save them or what to open, when and how to start cml...  Confusing.
+
+**1/27/2015 DAY TWO OF WEEK FOUR**
+I finished a part of yesterday's assignment but ran out of time.  Setting up the assignments in the correct folders was part of the issue.  I worked that out this morning.  I understand more of the sql and worked through the first set of problems.  Now on to Rails!
