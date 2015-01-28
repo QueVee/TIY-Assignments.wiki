@@ -50,3 +50,6 @@ I realized that I probably do know more than it seems.  I am able to help others
 
 **1/26/2015**
 I guess I wrote more ruby in my webpage than I realized.  Feel pretty good about that.
+
+**1/27/2015**
+This afternoon was much better after ironing out all the issues with where all the folders and pages were supposed to go.  Had a bunch of help from my fellow students: thank you to those of you who helped me.  This is supposed to be light bulb moments so my moment was the I actually started to understand sql!! Yeah, but wait... throw that out and move on to rails... !!!
