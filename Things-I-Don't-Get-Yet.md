@@ -47,3 +47,6 @@ I have a really hard time putting all the pieces together and getting it down on
  
 **1/26/2015 DAY ONE OF WEEK FOUR**
 I don't understand most of what we went over today.  Or, I should explain that it went so fast I am not sure where to start now.  The tutorials didn't really give the basics of the basics.
+
+**1/27/2015 DAY TWO OF WEEK FOUR**
+I am not sure if I understand rails.  The lecture was shorter this morning due to many issues with everyone trying to get the gems installed.  Goes by way too fast!  It looks alot like ruby again which I am not sure I ever grasped.  We will see what the evening brings.
