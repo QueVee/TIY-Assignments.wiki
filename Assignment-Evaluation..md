@@ -72,5 +72,5 @@ I finished a part of yesterday's assignment but ran out of time.  Setting up the
 **1/28/2015 DAY THREE OF WEEK FOUR**
 I did fairly well on last nights homework.  However, after going through today's lecture and seeing the posted assignment for today...  Wow, just wow.  I was ready to tackle anything and google everything but I confused myself with syntax.
 
-**1/29/2014**
+**1/29/2014 DAY FOUR OF WEEK FOUR**
 This assignment makes me feel like the cards assignments.  Overwhelmed.  I have the very basics sitting on the edge of the brain shelf; not fully seated.  I know all this work is culminating to a point where we will be working on our final projects.  I fear my full awakening to all this information will not come in time.
