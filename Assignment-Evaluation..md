@@ -68,3 +68,6 @@ I feel pretty good about yesterday's assignment but would have liked more time i
 
 **1/27/2015 DAY TWO OF WEEK FOUR**
 I finished a part of yesterday's assignment but ran out of time.  Setting up the assignments in the correct folders was part of the issue.  I worked that out this morning.  I understand more of the sql and worked through the first set of problems.  Now on to Rails!
+
+**1/28/2015 DAY THREE OF WEEK FOUR**
+I did fairly well on last nights homework.  However, after going through today's lecture and seeing the posted assignment for today...  Wow, just wow.  I was ready to tackle anything and google everything but I confused myself with syntax.
