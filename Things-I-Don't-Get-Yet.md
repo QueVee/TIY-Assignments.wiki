@@ -50,3 +50,6 @@ I don't understand most of what we went over today.  Or, I should explain that i
 
 **1/27/2015 DAY TWO OF WEEK FOUR**
 I am not sure if I understand rails.  The lecture was shorter this morning due to many issues with everyone trying to get the gems installed.  Goes by way too fast!  It looks alot like ruby again which I am not sure I ever grasped.  We will see what the evening brings.
+
+**1/28/2015 DAY THREE OF WEEK FOUR**
+Sql made more sense to me, but I thought with help from google I could get by.  The setting up and getting started was difficult again.  Also, I had so many issues with getting the correct syntax I had errors all over the place! :)  Although I did find that I might have a rails version bug.  Not sure until I ask Brian at a better hour of the day!
