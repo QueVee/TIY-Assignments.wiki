@@ -53,3 +53,6 @@ I am not sure if I understand rails.  The lecture was shorter this morning due t
 
 **1/28/2015 DAY THREE OF WEEK FOUR**
 Sql made more sense to me, but I thought with help from google I could get by.  The setting up and getting started was difficult again.  Also, I had so many issues with getting the correct syntax I had errors all over the place! :)  Although I did find that I might have a rails version bug.  Not sure until I ask Brian at a better hour of the day!
+
+**1/29/2015 DAY FOUR OF WEEK FOUR**
+I struggle with understanding all the information as a whole.  Today was tough trying to keep up.  Trying to take notes, watch and listen at speed are difficult when I am trying to figure this out. I still have trouble setting up my computer and files correctly.  When I have computer issues I have no idea of how to fix them so I get behind and don't complete much of anything.
