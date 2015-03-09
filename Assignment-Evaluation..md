@@ -2,15 +2,13 @@
 
 I think the pre-work was a good beginning.  I understood what was asked of me.  I went through some of the steps more than once to make sure I, either understood it better or because it didn't click the first time.
 
-The GitHub tutorial was helpful but I still don't understand it all.  Probably my fault for not spending more time on it.
+The GitHub tutorial was helpful but I still don't understand it all.  
 
 Every part of the of the assignment, except command line, was new to me!
 
 **Followup for today's assignment:**
 
-Let's just say I miscalculated the time it would take me to do certain tasks!  GitHub completely threw me.  I thought I understood it better.  I remembered a lot of the second half of lecture but was really fuzzy on the first half.  I will need to take better notes!
-
-I also worked on only one file and I think I chose poorly.  I should have started on the code.  I believe it would have been more beneficial.  I did get half of it completed but had trouble getting it to run. 
+Let's just say I miscalculated the time it would take me to do certain tasks!  GitHub completely threw me.  I thought I understood it better.  I remembered a lot of the second half of lecture but was really fuzzy on the first half.  
 
 **1/6/2015 DAY TWO!!!**
 
@@ -28,7 +26,7 @@ I worked a lot with Andell today.  So far I am through two of the assignments, b
 
 This morning was tough with the numbers again.  I can't seem to wrap my head around the concepts enough to get started. 
 
-After lecture, everything is in perspective until I get on my own!  The game sent us into another direction with new things. I guess I don't know enough to ask the right questions.  
+After lecture, everything is in perspective until I get on my own!  The game sent us into another direction with new things.   
 
 **1/9/2015 DAY FIVE!!**
 
@@ -36,7 +34,7 @@ The assignment for last night was easier than the rest, however, I had to really
 
 **1/12/2015 DAY EIGHT!!!**
 
-I am hoping the Ruby Koans will help.  I am so confused about all of this.  I start each morning understanding what I see during lecture but get lost when it comes to application.  Obviously, I am not getting this stuff.
+I am hoping the Ruby Koans will help.  I am so confused about all of this.  I start each morning understanding what I see during lecture but get lost when it comes to application.  
 
 After lab I feel better. Having Andell walk me through each step has been a tremendous help.  It's one thing though to have two pages to work on, but wolf, wolfpack and two test pages???  Yikes.
 
@@ -61,7 +59,7 @@ I didn't realized how lost I was until today.  I didn't get yesterday's assignme
 **1/22/2015 DAY THREE OF FOUR DAY WEEK**
 I didn't get much of the assignment completed for yesterday.  I was really stuck on how to get everything to html.  It is easier to make a simple webpage and put it out there than taking .rb files and getting them to work there.  So confused.
 
-The assignment for the weekend seemed really daunting.  I read and re-read the Middleman "Getting Started"  page trying to get a grasp on what to do.  Google search wasn't much better.  It seems most others who used Middleman had other features or were using some other 'something' I didn't understand.  I spent hours researching.  I finally went home and decided to start writing out my plans for my site.  Made some progress.  I read the Middleman "Getting Started" one more time and "Template Helpers" page. This time I actually this I understand some of it.
+The assignment for the weekend seemed really daunting.  I read and re-read the Middleman "Getting Started"  page trying to get a grasp on what to do.  Google search wasn't much better.  It seems most others who used Middleman had other features or were using some other 'something' I didn't understand.  I spent hours researching.  I finally went home and decided to start writing out my plans for my site.  Made some progress.  I read the Middleman "Getting Started" one more time and "Template Helpers" page. This time I actually think I understand some of it.
 
 **1/26/2015 DAY ONE OF WEEK FOUR**
 I feel pretty good about yesterday's assignment but would have liked more time if you can imagine that!  This assignment has me stumped.  So many files: where to save them or what to open, when and how to start cml...  Confusing.
